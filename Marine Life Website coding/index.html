@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport="width=device-width, initial-scale=1.0" />
+  <title>Marine Life Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 标题 -->
+    <h1>Marine Animal Fun Fact Archive</h1>
+
+    <!-- 顶部区域 -->
+    <div class="header-bar">
+      <div class="logo">🐬</div>
+      <div class="search-container">
+        <div class="search-icon">🔍</div>
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Try search for a name"
+        />
+        <button class="search-button">Search</button>
+      </div>
+    </div>
+
+    <!-- 内容主体 -->
+    <div class="main-content">
+      <!-- 左侧筛选 -->
+      <div class="filter-sidebar">
+        <button class="filter-btn active">Filter</button>
+        <button class="filter-btn">Color</button>
+        <button class="filter-btn">Region</button>
+        <button class="filter-btn">Size</button>
+        <button class="filter-btn">Diet</button>
+        <button class="filter-btn">Habitat</button>
+      </div>
+
+      <!-- 右侧图片展示 -->
+      <div class="grid-container">
+        <div class="grid-item" data-note="Each dolphin has its own unique whistle. This whistle is the name of the other dolphins. They use this sound to communicate to different companions.">
+          <img src="img/1-1.jpg" alt="Marine animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+        <div class="grid-item" data-note="Sea turtles can live for over 100 years and return to the same beach to lay eggs.">
+          <img src="img/1-2.jpg" alt="Marine animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+
+        <div class="grid-item active" data-note="Each dolphin has its own unique whistle. This whistle is the name of the other dolphins. They use this sound to communicate to different companions.">
+          <img src="img/2-1.jpg" alt="dolphins animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+        <div class="grid-item" data-note="Walruses use their long tusks to haul themselves out of the water and to break through ice.">
+          <img src="img/2-2.jpg" alt="Marine animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+
+        <div class="grid-item" data-note="The viperfish has long, needle-like teeth and a hinged lower jaw to catch prey.">
+          <img src="img/3-1.jpg" alt="Marine animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+        <div class="grid-item" data-note="Great white sharks can detect a single drop of blood in 25 gallons (100 liters) of water.">
+          <img src="img/3-2.jpg" alt="Marine animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+
+        <div class="grid-item" data-note="Some species of octopus can change both their color and texture to blend in with their surroundings.">
+          <img src="img/4-1.jpg" alt="Marine animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+        <div class="grid-item active" data-note="Since crabs don't have ears, they actually listen with their feet. Sound travels differently through water, allowing them to sense sound waves and determine if there are any enemies nearby.">
+          <img src="img/4-2.jpg" alt="crabs animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+
+        <div class="grid-item" data-note="Blue-spotted stingrays bury themselves in the sand to hide from predators and ambush prey.">
+          <img src="img/5-1.jpg" alt="Marine animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+        <div class="grid-item" data-note="Jellyfish have been around for more than 650 million years, which means they outdate both dinosaurs and sharks.">
+          <img src="img/5-2.jpg" alt="Marine animal" />
+          <div class="did-you-know">
+            <strong>Did you know?</strong>
+            <span class="note-text"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
